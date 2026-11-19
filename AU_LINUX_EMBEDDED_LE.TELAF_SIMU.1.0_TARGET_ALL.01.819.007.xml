@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/LE.TELAF_SIMU.1.0"/>
+  <project name="clo/le/Platform/TelAF" path="src/telaf" revision="7156795b7667c703910e222a632e1b2e9c3fcae9" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/legato-af" path="src/legato/legato-af" revision="756653d43c18f7fd0bec903fbb20728a34080a00" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/legatoproject/Kconfiglib" path="src/legato/3rdParty/Kconfiglib" revision="ae147b3d2727b222653183b5abf77e38c052b595" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/legatoproject/legato-3rdParty-jansson" path="src/legato/3rdParty/jansson" revision="cfed4c57d3deffab23e2e368d264a4087afc46ab" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/platform/telaf-api" path="src/telaf/interfaces" revision="83599083602588ebd9da5b10a0833ef339637ac5" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/platform/telaf-pa" path="src/telaf-pa" revision="c0aa2cac698aeba06e6610d0c4cc27405374f984" upstream="refs/heads/telaf-pa-simulation.lnx.1.0" dest-branch="refs/heads/telaf-pa-simulation.lnx.1.0"/>
+  <project name="clo/le/platform/telaf-pa-default" path="src/telaf-pa-default" revision="d8d2a9ed86d98168e5fb3d6d7194d42ca70557ef" upstream="refs/heads/telaf.lnx.1.1" dest-branch="refs/heads/telaf.lnx.1.1"/>
+  <project name="clo/le/platform/telaf-simulation" path="src/telaf-simulation" revision="76ebb7fcef82847d8c90bec281df0d8696cbe0f2" upstream="refs/heads/telaf-pa-simulation.lnx.1.0" dest-branch="refs/heads/telaf-pa-simulation.lnx.1.0"/>
+</manifest>
