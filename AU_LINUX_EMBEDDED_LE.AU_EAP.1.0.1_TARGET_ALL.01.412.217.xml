@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="clo" fetch="https://git.codelinaro.org" review="codelinaro.org"/>
+  <default remote="clo" revision="refs/heads/LE.AU_EAP.1.0.1"/>
+  <project name="clo/le/eap-qti-kernel" path="sources/eap-qti-kernel" revision="130e0cc062fe68b681a51e4fa5b4f7bce4ad7e7e" upstream="refs/heads/mdm-eap.lnx.2.0.c22" dest-branch="refs/heads/mdm-eap.lnx.2.0.c22"/>
+  <project name="clo/le/meta-qti-eap" path="sources/meta-qti-eap" revision="9bcc5ec6a8b83bcafd2c00f953360ca5b42ca8a8" upstream="refs/heads/mdm-eap.lnx.2.0.c22" dest-branch="refs/heads/mdm-eap.lnx.2.0.c22"/>
+  <project name="clo/la/platform/hardware/qcom/gps" path="hardware/qcom/gps" revision="130be34225a7a59e056e339346acfcf67ca433b7" upstream="refs/heads/location.lnx.4.0.c48" dest-branch="refs/heads/location.lnx.4.0.c48"/>
+  <project name="clo/la/platform/hardware/ril" path="telux/services/ril" revision="15816276222b215c7f4ab92294465dae022e97c0" upstream="refs/heads/telsdk.lnx.2.0.c27" dest-branch="refs/heads/telsdk.lnx.2.0.c27"/>
+  <project name="clo/le/platform/open-source/telematics-apps" path="telematics/apps/open-source" revision="08f968349d80509d4787eb8673bd7cad5ddb3e88" upstream="refs/heads/telsdk.lnx.2.0.c27" dest-branch="refs/heads/telsdk.lnx.2.0.c27"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/dataservices" path="vendor/qcom/opensource/dataservices" revision="d04e4531292d86976dd5fac109f387703acbb652" upstream="refs/heads/data.lnx.1.13" dest-branch="refs/heads/data.lnx.1.13"/>
+  <project name="clo/la/platform/vendor/qcom-opensource/location" path="vendor/qcom/opensource/location" revision="5737defa6f2a3342ae9159d35e18bf30ad5ddc5a" upstream="refs/heads/location.lnx.4.0.c48" dest-branch="refs/heads/location.lnx.4.0.c48"/>
+  <project name="clo/le/platform/vendor/qcom-opensource/snaptel-sdk" path="telux/public" revision="86708a12bd3cdaeefa659360ea482127971d7259" upstream="refs/heads/telsdk.lnx.2.0.c27" dest-branch="refs/heads/telsdk.lnx.2.0.c27"/>
+</manifest>
