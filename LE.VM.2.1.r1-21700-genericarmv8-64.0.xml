@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <refs>
+        <image name="DISPLAY.LA.6.0.R1" project="techpack/display/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_TECHPACK_DISPLAY.LA.6.0.R1.00.00.00.000.181" targets="dummy"/>
+        <image name="KERNEL.PLATFORM.5.0.R1" project="kernelplatform/manifest" server="https://git.codelinaro.org/clo/la" tag="AU_LINUX_KERNEL.PLATFORM.5.0.R1.00.00.00.099.213" targets="dummy"/>
+        <image name="LE.FRAMEWORK.2.0.R11" project="le/framework/manifest" server="https://git.codelinaro.org/clo/le" tag="AU_LINUX_EMBEDDED_LE.FRAMEWORK.2.0.R11_TARGET_ALL.01.319.122" targets="dummy"/>
+    </refs>
+    <remote fetch="https://git.codelinaro.org/clo/le" name="clo-le"/>
+    <default remote="clo-le" revision="dummy_revision" sync-c="true" sync-tags="false"/>
+    <project remote="clo-le" name="aosphal-adaptation" path="src/aosphal-adaptation" revision="7b6313407da0d4b35d603ced0f629cf146f4c711" upstream="refs/heads/aosphal-le-adaptation.lnx.3.0.r6-rel"/>
+    <project remote="clo-le" name="fs/external/mtd-utils" path="src/filesystems/mtd-utils" revision="4d32bde3e99ad9a2de2a1333235cabba179ceaa3" upstream="refs/heads/core-technologies.lnx.16.0.r2-rel"/>
+    <project remote="clo-le" name="meta-qti-aosphal-adaptation" path="poky/meta-qti-aosphal-adaptation" revision="955df3262899c1370689ab26c0d5cb8c561a45ed" upstream="refs/heads/aosphal-le-adaptation.lnx.3.0.r6-rel"/>
+    <project remote="clo-le" name="meta-qti-avf" path="poky/meta-qti-avf" revision="bf1e742845fe61dc4289c56a613239e782f57716" upstream="refs/heads/le-avf.lnx.1.0.r2-rel"/>
+    <project remote="clo-le" name="meta-qti-core" path="poky/meta-qti-core" revision="382102515e449036d3dab46ad0df5bac0a64a1f3" upstream="refs/heads/core-technologies.lnx.16.0.r2-rel"/>
+    <project remote="clo-le" name="meta-qti-linuxsecurity" path="poky/meta-qti-linuxsecurity" revision="069fc00bc078b801e3490c43725687f2cbcb0c0d" upstream="refs/heads/linuxsecurity.lnx.2.1.r1-rel"/>
+    <project remote="clo-le" name="meta-qti-security" path="poky/meta-qti-security" revision="d1707b6fe1b28b86d0e838cbb121a53b6d7a42ca" upstream="refs/heads/sec-userspace.lnx.14.0.r33-rel"/>
+    <project remote="clo-le" name="meta-qti-touch" path="poky/meta-qti-touch" revision="70672882df5e95464479cb445f6f5548648f4817" upstream="refs/heads/touch-kernel.lnx.11.0.r10-rel"/>
+    <project remote="clo-le" name="platform/vendor/opensource/touch-drivers" path="src/vendor/qcom/opensource/touch-drivers" revision="a0226d023193da1e224875969b482018b2b466d6" upstream="refs/heads/touch-kernel.lnx.11.0.r10-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom-opensource/display-commonsys-intf" path="src/display/vendor/qcom/opensource/commonsys-intf/display" revision="1e531b4562e8ded5110ee0514dc8f3db2f54c6fd" upstream="refs/heads/display-sysintf.lnx.15.0.r13-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom-opensource/eSE-devicetree" path="vendor/qcom/opensource/eSE-devicetree" revision="a9adaa8848e12dbb54290814048669f878794de8" upstream="refs/heads/sec-kernel.lnx.14.0.r33-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom-opensource/vm-interlink" path="src/vendor/qcom/opensource/vm-interlink" revision="c9f19bc915fcca5ec5c3e93603f7fee63c58795c" upstream="refs/heads/le-avf.lnx.1.0.r2-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom/opensource/dsp-devicetree" path="src/vendor/qcom/opensource/dsp-devicetree" revision="be71c130bf8692c6fc59cef1d07980dd305e8a30" upstream="refs/heads/dsp-kernel.lnx.3.0.r3-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom/opensource/dsp-kernel" path="src/vendor/qcom/opensource/dsp-kernel" revision="5e4afb3affa0e4a83ba29ac773e9fa40f2f26140" upstream="refs/heads/dsp-kernel.lnx.3.0.r3-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom/opensource/psi_daemon" path="src/vendor/qcom/opensource/psi_daemon" revision="e35bcaf031e5691f1ff43e7673c6457aae7bf10f" upstream="refs/heads/kernel.apps.lnx.3.0.r10-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom/opensource/securemsm-devicetree" path="src/vendor/qcom/opensource/securemsm-devicetree" revision="2a1e9d24a15f076632fe22cc71fe77d600d5765b" upstream="refs/heads/sec-kernel.lnx.14.0.r33-rel"/>
+    <project remote="clo-le" name="platform/vendor/qcom/opensource/securemsm-kernel" path="src/vendor/qcom/opensource/securemsm-kernel" revision="514a39fd02741ba2365ed04f51374473724fa8e6" upstream="refs/heads/sec-kernel.lnx.14.0.r33-rel"/>
+    <project remote="clo-le" name="platform/vendor/st/opensource/eSE-driver" path="vendor/st/opensource/eSE-driver" revision="9a36538f20cb242bde9511be30528b67f6bff7fc" upstream="refs/heads/sec-kernel.lnx.14.0.r33-rel"/>
+    <project remote="clo-le" name="qc/components/dsp-services-vndr.lnx/oe-recipes" path="poky/meta-qti-bsp/recipes-multimedia/adsprpc" revision="040665a550b7d95e56fd1bb9fafe3e3807083f34" upstream="refs/heads/dsp-kernel.lnx.3.0.r3-rel"/>
+</manifest>
